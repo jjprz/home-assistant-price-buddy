@@ -9,7 +9,6 @@
 
 **English** · [Español](README.es.md)
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
 [![Validate](https://github.com/jjprz/home-assistant-price-buddy/actions/workflows/validate.yml/badge.svg)](https://github.com/jjprz/home-assistant-price-buddy/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -31,18 +30,25 @@ No external Python dependencies: it uses Home Assistant's shared HTTP session.
 
 ## Installation
 
-### HACS (recommended)
+<!-- ha-marketplace:exclude-start -->
+### Marketplace (Home Assistant 2026.11 or later)
+
+[![Open in your Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=jjprz&repository=home-assistant-price-buddy&category=integration)
+
+1. Go to **Settings → Marketplace**, search for **Price Buddy** and install it. If it is not listed yet, use the button above to add this repository by its link.
+2. Restart Home Assistant.
+
+### HACS (before Home Assistant 2026.11)
 
 1. In HACS, open the menu (⋮) → **Custom repositories**.
 2. Add `https://github.com/jjprz/home-assistant-price-buddy` with type **Integration**.
 3. Search for **Price Buddy**, download it and restart Home Assistant.
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jjprz&repository=home-assistant-price-buddy&category=integration)
-
 ### Manual
 
 1. Copy `custom_components/price_buddy` to `/config/custom_components/price_buddy`.
 2. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 

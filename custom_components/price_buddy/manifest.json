@@ -1,6 +1,9 @@
 {
   "domain": "price_buddy",
   "name": "Price Buddy",
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
   "codeowners": [
     "@jjprz"
   ],
@@ -10,5 +13,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/jjprz/home-assistant-price-buddy/issues",
   "requirements": [],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }

@@ -23,6 +23,17 @@ Cada producto genera una entidad con:
 
 Los productos nuevos se añaden sin reiniciar Home Assistant. Cuando un producto se elimina de Price Buddy, su entidad queda no disponible para conservar el historial; puede borrarse después desde el registro de entidades.
 
+## Instalación
+
+<!-- ha-marketplace:exclude-start -->
+### Marketplace (Home Assistant 2026.11 o posterior)
+
+[![Abrir en el Marketplace de tu Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=jjprz&repository=home-assistant-price-buddy&category=integration)
+
+1. Ve a **Ajustes → Marketplace**, busca **Price Buddy** e instálala. Si todavía no aparece, usa el botón de arriba para añadir este repositorio por su enlace.
+2. Reinicia Home Assistant.
+<!-- ha-marketplace:exclude-end -->
+
 ## Instalación manual
 
 1. Copia la carpeta `custom_components/price_buddy` a:
